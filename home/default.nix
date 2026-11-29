@@ -239,7 +239,7 @@ in
   services = {
     gpg-agent = lib.mkIf workstation {
       enable = true;
-      enableSshSupport = true;
+      enableSshSupport = pkgs.stdenv.hostPlatform.isLinux;
       grabKeyboardAndMouse = true;
       pinentry =
         if pkgs.stdenv.hostPlatform.isLinux then

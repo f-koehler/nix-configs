@@ -1,4 +1,5 @@
 {
+  config,
   lib,
   pkgs,
   ...
@@ -28,7 +29,7 @@ lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
       on-focused-monitor-changed = [ "move-mouse monitor-lazy-center" ];
 
       mode.main.binding = {
-        alt-enter = "exec-and-forget ${pkgs.alacritty}/bin/alacritty";
+        alt-enter = "exec-and-forget /usr/bin/open -a ${lib.escapeShellArg "${config.home.homeDirectory}/Applications/Home Manager Apps/Ghostty.app"}";
 
         # i3 wraps focus by default
         alt-h = "focus --boundaries-action wrap-around-the-workspace left";

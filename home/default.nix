@@ -197,10 +197,11 @@ in
     gpg = {
       enable = true;
     };
-    ghostty = lib.mkIf (pkgs.stdenv.hostPlatform.isLinux && workstation) {
+    ghostty = lib.mkIf workstation {
       enable = true;
+      package = if pkgs.stdenv.hostPlatform.isLinux then pkgs.ghostty else pkgs.ghostty-bin;
       systemd = {
-        enable = true;
+        enable = pkgs.stdenv.hostPlatform.isLinux;
       };
     };
     man = {

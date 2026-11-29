@@ -62,7 +62,6 @@ in
     };
 
     packages = [
-      pkgs.scanmem
       pkgs.age
       pkgs.devenv
       pkgs.glow
@@ -87,6 +86,7 @@ in
     )
     ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
       # pkgs.zotero
+      pkgs.scanmem
     ];
 
     pointerCursor = lib.mkIf (pkgs.stdenv.hostPlatform.isLinux && workstation) {

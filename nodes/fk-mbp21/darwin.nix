@@ -1,6 +1,7 @@
 {
   config,
   inputs,
+  lib,
   user,
   ...
 }:
@@ -21,5 +22,16 @@
       taps = [ ];
     };
   };
-  homebrew.taps = builtins.attrNames config.nix-homebrew.taps;
+  homebrew.taps = [ "deskflow/tap" ];
+
+  system.activationScripts.userDefaults.text =
+    let
+      primaryUser = lib.escapeShellArg config.system.primaryUser;
+    in
+    lib.mkAfter ''
+      # Free Command-Space for AeroSpace while preserving other macOS shortcuts.
+      /bin/launchctl asuser "$(/usr/bin/id -u ${primaryUser})" /usr/bin/sudo -u ${primaryUser} -- \
+        /usr/bin/defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 64 \
+        '<dict><key>enabled</key><false/><key>value</key><dict><key>type</key><string>standard</string><key>parameters</key><array><integer>65535</integer><integer>49</integer><integer>1048576</integer></array></dict></dict>'
+    '';
 }

@@ -30,6 +30,7 @@ lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
 
       mode.main.binding = {
         alt-enter = "exec-and-forget /usr/bin/open -a ${lib.escapeShellArg "${config.home.homeDirectory}/Applications/Home Manager Apps/Ghostty.app"}";
+        cmd-space = "exec-and-forget /usr/bin/open 'vicinae://toggle'";
 
         # i3 wraps focus by default
         alt-h = "focus --boundaries-action wrap-around-the-workspace left";

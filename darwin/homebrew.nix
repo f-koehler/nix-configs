@@ -5,7 +5,7 @@
     enableFishIntegration = true;
     enableZshIntegration = true;
     casks = [
-      "deskflow"
+      "deskflow/tap/deskflow"
       "nextcloud"
       "obsidian"
       "zotero"

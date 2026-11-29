@@ -12,17 +12,21 @@
     taps = {
       "homebrew/homebrew-core" = inputs.homebrew-core;
       "homebrew/homebrew-cask" = inputs.homebrew-cask;
-      "deskflow/tap" = inputs.homebrew-deskflow;
+      "deskflow/homebrew-tap" = inputs.homebrew-deskflow;
     };
     mutableTaps = false;
     trust = {
       formulae = [ ];
-      casks = [ ];
+      casks = [ "deskflow/tap/deskflow" ];
       commands = [ ];
       taps = [ ];
     };
   };
-  homebrew.taps = [ "deskflow/tap" ];
+  homebrew.taps = [
+    "homebrew/core"
+    "homebrew/cask"
+    "deskflow/tap"
+  ];
 
   system.activationScripts.userDefaults.text =
     let

@@ -15,7 +15,7 @@ in
       (homeManagerApp "Firefox")
       (homebrewApp "Obsidian")
       (homeManagerApp "KeePassXC")
-      (homeManagerApp "Alacritty")
+      (homeManagerApp "Ghostty")
     ];
     show-recents = false;
     tilesize = 32;

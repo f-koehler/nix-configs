@@ -9,6 +9,7 @@
       "nextcloud"
       "obsidian"
       "zotero"
+      "vicinae"
     ]
     ++ lib.optional (hasTag "speqtral") "microsoft-teams"
     ++ lib.optional (hasTag "personal") "telegram";

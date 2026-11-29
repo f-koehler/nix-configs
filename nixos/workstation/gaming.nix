@@ -18,6 +18,9 @@
         enable = true;
         # provides mangoapp for `gamescope --mangoapp`
         extraPackages = [ pkgs.mangohud ];
+        extraCompatPackages = with pkgs; [
+          proton-ge-bin
+        ];
       };
     };
     environment.systemPackages = [ pkgs.itch ];

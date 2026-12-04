@@ -57,6 +57,16 @@
                   scale = 1.0;
                   transform = "normal";
                 };
+
+                work-rosen-tv = {
+                  make = "Samsung Electric Company";
+                  model = "SAMSUNG";
+                  serial = "0x01000E00";
+                  mode = "3840x2160@60";
+                  position = "0,0";
+                  scale = 1.5;
+                  transform = "normal";
+                };
               };
 
               kanshiOutput =
@@ -217,6 +227,28 @@
                   ];
 
                   exec = "${moveWorkspacesToWork}";
+                };
+              }
+              {
+                profile = {
+                  name = "work-rosen";
+
+                  outputs = [
+                    (
+                      kanshiOutput monitors.work-rosen-tv
+                      // {
+                        status = "enable";
+                      }
+                    )
+                    (
+                      kanshiOutput monitors.laptop
+                      // {
+                        status = "enable";
+                        # Right of the TV, bottom edges aligned.
+                        position = "3840,960";
+                      }
+                    )
+                  ];
                 };
               }
             ];

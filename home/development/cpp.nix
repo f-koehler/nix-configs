@@ -17,6 +17,7 @@
           pkgs.cmake
           pkgs.gnumake
           pkgs.ninja
+          pkgs.gdb
         ]
         # on macOS gcc would shadow the Apple toolchain in PATH
         ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [

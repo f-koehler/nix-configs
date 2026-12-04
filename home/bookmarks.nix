@@ -5,7 +5,7 @@
     bookmarks = [
       {
         name = "My Agile (All Projects)";
-        url = "http://10.1.5.5:3000/agile/board?set_filter=1&f%5B%5D=assigned_to_id&op%5Bassigned_to_id%5D=%3D&v%5Bassigned_to_id%5D%5B%5D=me&f_status%5B%5D=1&f_status%5B%5D=7&f_status%5B%5D=2&f_status%5B%5D=4&f_status%5B%5D=18&f_status%5B%5D=8&f_status%5B%5D=11&f_status%5B%5D=10&f_status%5B%5D=6&f_status%5B%5D=9&c%5B%5D=project&c%5B%5D=tracker&c%5B%5D=done_ratio&c%5B%5D=parent";
+        url = "http://10.1.5.5:3000/agile/board?set_filter=1&f%5B%5D=assigned_to_id&op%5Bassigned_to_id%5D=%3D&v%5Bassigned_to_id%5D%5B%5D=me&f_status%5B%5D=1&f_status%5B%5D=7&f_status%5B%5D=2&f_status%5B%5D=4&f_status%5B%5D=18&f_status%5B%5D=8&f_status%5B%5D=11&f_status%5B%5D=10&c%5B%5D=project&c%5B%5D=tracker&c%5B%5D=done_ratio&c%5B%5D=parent";
       }
       {
         name = "pve-qnex-apps";

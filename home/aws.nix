@@ -36,7 +36,7 @@
       };
     };
     home.file = {
-      ".aws/credentials" = {
+      "${config.programs.awscli.credentialsFile}" = {
         source = config.lib.file.mkOutOfStoreSymlink "${config.sops.templates."aws-credentials".path}";
       };
     };

@@ -23,6 +23,7 @@
       {
         home.packages = [
           pkgs.flamegraph
+          pkgs.sonarqube-cli
         ];
       };
 }

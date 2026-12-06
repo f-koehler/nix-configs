@@ -46,6 +46,7 @@ in
           pkgs.networkmanager
           pkgs.brightnessctl
           pkgs.wl-clipboard
+          pkgs.nwg-displays
         ];
 
         qt = {

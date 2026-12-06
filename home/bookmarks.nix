@@ -32,6 +32,10 @@
         name = "Pedalah";
         url = "https://pedalah.com/";
       }
+      {
+        name = "FIT File Editor";
+        url = "https://fitfileeditor.com/";
+      }
     ];
   }
   {

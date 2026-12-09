@@ -35,6 +35,25 @@
             "toml"
             "xml"
           ];
+          userKeymaps = [
+            {
+              # Vim-like split handling in the terminal. Uses ctrl-k as prefix
+              # because ctrl-w deletes a word in the shell.
+              context = "Terminal";
+              bindings = {
+                "ctrl-k h" = "workspace::ActivatePaneLeft";
+                "ctrl-k j" = "workspace::ActivatePaneDown";
+                "ctrl-k k" = "workspace::ActivatePaneUp";
+                "ctrl-k l" = "workspace::ActivatePaneRight";
+                "ctrl-k ctrl-h" = "workspace::ActivatePaneLeft";
+                "ctrl-k ctrl-j" = "workspace::ActivatePaneDown";
+                "ctrl-k ctrl-k" = "workspace::ActivatePaneUp";
+                "ctrl-k ctrl-l" = "workspace::ActivatePaneRight";
+                "ctrl-k s" = "pane::SplitHorizontal";
+                "ctrl-k v" = "pane::SplitVertical";
+              };
+            }
+          ];
           userSettings = {
             agent = {
               dock = "right";

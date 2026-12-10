@@ -55,8 +55,69 @@
         url = "https://eel.is/c++draft/";
       }
       {
+        name = "vcpkg packages";
+        url = "https://vcpkg.io/en/packages";
+      }
+      {
         name = "cpp-grail";
         url = "https://bashar-ahmed.github.io/cpp-grail/";
+      }
+    ];
+  }
+  {
+    name = "Self-Hosted";
+    bookmarks = [
+      {
+        name = "Audiobookshelf";
+        url = "https://audiobookshelf.corgi-dojo.ts.net";
+      }
+      {
+        name = "Floppy";
+        url = "https://floppy.corgi-dojo.ts.net";
+      }
+      {
+        name = "Immich";
+        url = "https://immich.corgi-dojo.ts.net";
+      }
+      {
+        name = "Jellyfin";
+        url = "https://jellyfin.corgi-dojo.ts.net";
+      }
+      {
+        name = "Nextcloud";
+        url = "https://nextcloud.corgi-dojo.ts.net";
+      }
+      {
+        name = "Komga";
+        url = "https://komga.corgi-dojo.ts.net";
+      }
+      {
+        name = "Pinchflat";
+        url = "https://pinchflat.corgi-dojo.ts.net";
+      }
+      {
+        name = "Dreeve";
+        url = "https://dreeve.corgi-dojo.ts.net";
+      }
+      {
+        name = "Mealie";
+        url = "https://mealie.corgi-dojo.ts.net";
+      }
+      {
+        name = "Wanderer";
+        url = "https://wanderer.corgi-dojo.ts.net";
+      }
+      {
+        name = "Forgejo";
+        url = "https://forgejo.corgi-dojo.ts.net";
+      }
+      {
+        name = "Paperless";
+        url = "https://paperless.corgi-dojo.ts.net";
+      }
+      {
+        name = "Homepage";
+        url = "https://homepage.corgi-dojo.ts.net";
       }
     ];
   }

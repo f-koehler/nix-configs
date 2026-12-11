@@ -12,8 +12,16 @@
         url = "pve-qnex-apps.speqtranet.com:8006";
       }
       {
+        name = "pve-infra";
+        url = "https://10.1.0.47:8006";
+      }
+      {
         name = "GitHub Actions Runners";
         url = "https://github.com/organizations/SpeQtral/settings/actions/runners";
+      }
+      {
+        name = "SpeQtral Computers";
+        url = "https://speqtralquantum.sharepoint.com/:l:/r/sites/management/Lists/SpeQtral%20Computers?e=GCmsHn";
       }
     ];
   })

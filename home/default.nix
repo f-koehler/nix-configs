@@ -75,6 +75,7 @@ in
       pkgs.sops
       pkgs.ssh-to-age
       pkgs.poppler-utils
+      pkgs.ssh-audit
     ]
     ++ lib.optionals workstation [
       pkgs.ccache

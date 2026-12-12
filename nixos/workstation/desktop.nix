@@ -40,6 +40,7 @@
             nssmdns4 = true;
           };
           flatpak.enable = true;
+          gnome.gcr-ssh-agent.enable = true;
           gvfs.enable = true;
           oo7.enable = true;
           dbus.packages = [ pkgs.gcr_3 ];

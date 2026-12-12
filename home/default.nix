@@ -104,11 +104,8 @@ in
       CMAKE_CXX_COMPILER_LAUNCHER = "ccache";
       VCPKG_ROOT = "${pkgs.vcpkg}/share/vcpkg";
     }
-    // lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
-      # gpg-agent only exports this from shell init, GUI apps in the sway session need it too
-      SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/gnupg/S.gpg-agent.ssh";
-    }
     // lib.optionalAttrs (pkgs.stdenv.hostPlatform.isLinux && workstation) {
+      SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/gcr/ssh";
       CMAKE_CUDA_COMPILER_LAUNCHER = "ccache";
       CMAKE_TOOLCHAIN_FILE = "${pkgs.vcpkg}/share/vcpkg/scripts/buildsystems/vcpkg.cmake";
     };
@@ -239,7 +236,7 @@ in
   services = {
     gpg-agent = lib.mkIf workstation {
       enable = true;
-      enableSshSupport = pkgs.stdenv.hostPlatform.isLinux;
+      enableSshSupport = false;
       grabKeyboardAndMouse = true;
       pinentry =
         if pkgs.stdenv.hostPlatform.isLinux then
